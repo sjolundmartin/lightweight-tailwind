@@ -86,3 +86,12 @@
 .bg-gray-100{background-color:#f7f7f7}
 .bg-gray-200{background-color:#e0e0e0}
 .bg-gray-300{background-color:#c0c0c0}
+
+/* hover */
+.hover\:bg-gray-100:hover{background-color:#f7f7f7}
+.hover\:bg-gray-200:hover{background-color:#e0e0e0}
+.hover\:bg-gray-300:hover{background-color:#c0c0c0}
+.hover\:cursor-pointer:hover{cursor:pointer}
+
+/* disabled */
+.disabled\:opacity-50:disabled{opacity:0.5}
